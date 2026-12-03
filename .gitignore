@@ -1,0 +1,10 @@
+# AI Agent & Design Workflow folders
+.agents/
+.claude/
+.codex/
+.impeccable/
+
+# Internal planning docs (remove these 3 lines if you want them on GitHub)
+ASSETS.md
+DESIGN.md
+PRODUCT.md

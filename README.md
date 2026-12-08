@@ -9,13 +9,13 @@ Personal portfolio website for **Harsh Tiwari**, showcasing selected software pr
 
 ## About
 
-This is a lightweight, responsive, static portfolio built with vanilla HTML, CSS, and JavaScript. It has no framework or build step. The site includes project previews and details, experience and profile sections, a downloadable resume, contact links, and a light/dark theme toggle.
+This is a lightweight, responsive, static portfolio built with vanilla HTML, CSS, and JavaScript. It has no framework or build step. The site includes project previews and details, experience and profile sections, a downloadable resume, contact links, recruiter mode, and a theme toggle. Theme order is the visitor's saved choice, system preference, then dark.
 
 ## Projects featured
 
 - **PrepDrill** — AI placement mock interview app. [Live demo](https://harshtiwari-dev.github.io/prepdrill/) · [Source](https://github.com/harshtiwari-dev/prepdrill)
 - **Pagebud** — Student task manager with Kanban, list, and analytics views. [Live demo](https://pagebud-harsh-tiwari.netlify.app/) · [Source](https://github.com/harshtiwari-dev/pagebud)
-- **FinTrack** — Client-side personal finance tracker with transaction summaries and charts. [Live demo](https://harshtiwari-dev.github.io/fintrack/) · [Source](https://github.com/harshtiwari-dev/fintrack)
+- **FinanceLog** — Client-side personal finance tracker with transaction summaries and charts. [Live demo](https://harshtiwari-dev.github.io/financelog) · [Source](https://github.com/harshtiwari-dev/financelog)
 
 ## Run locally
 
